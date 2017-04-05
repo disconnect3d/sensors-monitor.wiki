@@ -2,7 +2,7 @@
 
 ### Immediate app stopping while launching backend part from PyCharm [Windows]
 
-While starting the backend part via PyCharm IDE (manage.py runserver) an issue might occur when the app will close immediatelly without any error message, despite the fact that executing it from the command line will result in a success.
+While starting the backend part via PyCharm IDE (`manage.py runserver`) an issue might occur when the app will close immediately without any error message, despite the fact that executing it from the command line will result in a success.
 
 This happens due to a bug in Windows and can be fixed as follows:
 
