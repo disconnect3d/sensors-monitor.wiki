@@ -69,7 +69,7 @@ POST http://*host_address*/sensors/1/measurements
 ```json
 {
 	"value": 0.92,
-	"measurement_time": "1.1.2017 01:01"
+	"measurement_time": "1.1.2017 01:01",
 	"token": "<uuid token>"
 }
 ```
@@ -80,7 +80,7 @@ POST http://*host_address*/sensors/1/measurements
 {
 	"id": 3,
 	"value": 0.92,
-	"measurement_time": "1.1.2017 01:01"
+	"measurement_time": "1.1.2017 01:01",
 	"upload_time": "1.1.2017 01:02"
 }
 ```
