@@ -22,4 +22,4 @@ python3 ./manage.py runserver
 This will host up a development server at http://127.0.0.1:8000/
 
 Working with sensors/django ORM:
-* https://gyazo.com/65155e7751c7a69f1b89bfa984f6f3b2
+* https://i.gyazo.com/65155e7751c7a69f1b89bfa984f6f3b2.png
