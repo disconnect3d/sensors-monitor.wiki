@@ -3,7 +3,23 @@ Welcome to the sensors-monitor wiki!
 ## Starting the app
 The app is split into FrontEnd (FE) and BackEnd (BE) parts.
 
-### Launching backend part
+### Launching everything through Docker & Docker-compose
+Just fire:
+```bash
+$ docker-compose up
+```
+
+And everything will be spawned up and ready to go:
+* http://localhost:1337/ - frontend part
+* http://localhost:1337/api1/ - 1st monitor/backend/api
+* http://localhost:1337/api1/ - 2nd monitor/backend/api
+
+This spawns three containers:
+* nginx - which hosts frontend as it is just static files; it does also a reverse proxy to backend1 & backend2
+* backend1
+* backend2
+
+### Launching just backend part - for development
 
 Install all the dependencies (would be best to do it in a [Python virtual environment](http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/), so you won't litter your system's Python) - with pip (Python package manager):
 ```bash
