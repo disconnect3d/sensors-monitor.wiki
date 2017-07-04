@@ -39,3 +39,16 @@ This will host up a development server at http://127.0.0.1:8000/
 
 Working with sensors/django ORM:
 * https://i.gyazo.com/65155e7751c7a69f1b89bfa984f6f3b2.png
+
+## Our team
+
+* Piwnik Bartosz - Pifk0 - API tests
+* Potoczny Kamil - Kamill0 - frontend
+* Szyja Jacek - Neckk - sensors implementation
+* Czarnota Dominik - disconnect3d - CTO, sensors data receiver (TCP server), docker images/containers setup & deployment
+* Wilczak Anna - CEO, documentation
+* Zieliński Dariusz - dareek - frontend
+* Szydłowski Krzysztof - krisznal - frontend
+* Jar Magdalena - mjar - REST API - backend views & serializers
+* Skorwonek Krzysztof - kskowronek - REST API project, backend models, partial implementation of complex measurements
+* Tytuła Zofia - manual tests
